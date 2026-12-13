@@ -30,6 +30,16 @@ I'm continuously developing my skills in Manual Testing, API Testing, and Test A
 - TestNG and Maven.
 - Allure Reporting.
 
+### 3. Restful Booker API Testing
+- API testing using Postman.
+- CRUD operations: GET, POST, PUT, PATCH, DELETE.
+- [View Repository](https://github.com/abdelrahman-khalifa33/Restful-Booker-API-Testing)
+
+### 4. Automation Exercise API Testing
+- API testing using Postman.
+- User authentication, registration, account management, and products APIs.
+- [View Repository](https://github.com/abdelrahman-khalifa33/Automation-Exercise-API-Testing)
+
 ## 📚 Currently Learning
 
 - Advanced API Testing
